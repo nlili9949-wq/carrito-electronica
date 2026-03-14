@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tienda Electrónica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Tienda Electrónica</h1>
+<button onclick="logout()">Cerrar sesión</button>
+</header>
+
+<div class="productos">
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+<h3>Laptop para Estudiantes</h3>
+<p>$15000</p>
+<button onclick="agregarCarrito('Laptop',15000)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+<h3>Smartphone Android</h3>
+<p>$8000</p>
+<button onclick="agregarCarrito('Smartphone',8000)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1518441902110-eced7e1a5d6b">
+<h3>Audífonos Bluetooth</h3>
+<p>$1200</p>
+<button onclick="agregarCarrito('Audifonos',1200)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1593642634367-d91a135587b5">
+<h3>Monitor HD</h3>
+<p>$3500</p>
+<button onclick="agregarCarrito('Monitor',3500)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e">
+<h3>Tablet Android</h3>
+<p>$4500</p>
+<button onclick="agregarCarrito('Tablet',4500)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12">
+<h3>Smartwatch</h3>
+<p>$2500</p>
+<button onclick="agregarCarrito('Smartwatch',2500)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1519183071298-a2962be96d71">
+<h3>Cámara Digital</h3>
+<p>$6000</p>
+<button onclick="agregarCarrito('Camara Digital',6000)">AGREGAR AL CARRITO</button>
+</div>
+
+<div class="curso">
+<img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+<h3>Bocina Bluetooth</h3>
+<p>$1500</p>
+<button onclick="agregarCarrito('Bocina Bluetooth',1500)">AGREGAR AL CARRITO</button>
+</div>
+
+</div>
+
+<h2>Carrito de Compras</h2>
+
+<ul id="carrito"></ul>
+
+<h3 id="total"></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
